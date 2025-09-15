@@ -1,0 +1,81 @@
+2025-09-04 21:51:57,417 - __main__ - INFO - This is an info message
+2025-09-04 21:51:57,418 - __main__ - WARNING - This is a warning message
+2025-09-04 21:51:57,418 - __main__ - ERROR - This is an error message
+2025-09-05 10:09:56,935 - app.main - INFO - === Starting chat endpoint ===
+2025-09-05 10:09:56,936 - app.main - INFO - Received message: Total sales by category in 1997
+2025-09-05 10:09:56,974 - app.main - INFO - Schema loaded successfully
+2025-09-05 10:09:56,975 - app.main - INFO - Forecast request detected: False for message: Total sales by category in 1997
+2025-09-05 10:09:56,976 - app.main - INFO - Calling nl2sql_graph...
+2025-09-05 10:10:01,000 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-05 10:10:28,285 - app.main - INFO - === Starting chat endpoint ===
+2025-09-05 10:10:28,285 - app.main - INFO - Received message: forecast the total sales by category in next 2 monts
+2025-09-05 10:10:28,301 - app.main - INFO - Schema loaded successfully
+2025-09-05 10:10:28,301 - app.main - INFO - Forecast request detected: True for message: forecast the total sales by category in next 2 monts
+2025-09-05 10:10:28,303 - app.main - INFO - Calling nl2sql_graph...
+2025-09-05 10:10:30,388 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-05 10:10:30,396 - app.main - INFO - Processing forecast request
+2025-09-05 10:56:43,746 - app.rate_limiter - WARNING - Could not extract request object for rate limiting
+2025-09-05 10:56:43,748 - app.main - INFO - === Starting chat endpoint ===
+2025-09-05 10:56:43,748 - app.main - INFO - Received message: Total sales by category in 1997
+2025-09-05 10:56:43,770 - app.main - INFO - Schema loaded successfully
+2025-09-05 10:56:43,771 - app.main - INFO - Forecast request detected: False for message: Total sales by category in 1997
+2025-09-05 10:56:43,772 - app.main - INFO - Calling nl2sql_graph...
+2025-09-05 10:56:46,246 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-05 11:00:05,903 - app.rate_limiter - WARNING - Could not extract request object for rate limiting
+2025-09-05 11:00:05,905 - app.main - INFO - === Starting chat endpoint ===
+2025-09-05 11:00:05,905 - app.main - INFO - Received message: Total sales by category in 1997
+2025-09-05 11:00:05,920 - app.main - INFO - Schema loaded successfully
+2025-09-05 11:00:05,922 - app.main - INFO - Forecast request detected: False for message: Total sales by category in 1997
+2025-09-05 11:00:05,922 - app.main - INFO - Calling nl2sql_graph...
+2025-09-05 11:00:07,696 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-05 11:10:16,832 - app.rate_limiter - WARNING - Could not extract request object for rate limiting
+2025-09-05 11:10:16,833 - app.main - INFO - === Starting chat endpoint ===
+2025-09-05 11:10:16,833 - app.main - INFO - Received message: Total sales by category in 1997
+2025-09-05 11:10:16,853 - app.main - INFO - Schema loaded successfully
+2025-09-05 11:10:16,854 - app.main - INFO - Forecast request detected: False for message: Total sales by category in 1997
+2025-09-05 11:10:16,854 - app.main - INFO - Calling nl2sql_graph...
+2025-09-05 11:10:19,366 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-05 11:25:55,328 - app.main - INFO - === Starting chat endpoint ===
+2025-09-05 11:25:55,328 - app.main - INFO - Received message: Total sales by category in 1997
+2025-09-05 11:25:55,335 - app.main - INFO - Schema loaded successfully
+2025-09-05 11:25:55,335 - app.main - INFO - Forecast request detected: False for message: Total sales by category in 1997
+2025-09-05 11:25:55,335 - app.main - INFO - Calling nl2sql_graph...
+2025-09-05 11:25:57,415 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-05 11:36:15,245 - app.main - INFO - === Starting chat endpoint ===
+2025-09-05 11:36:15,245 - app.main - INFO - Received message: Total sales by category in 1997
+2025-09-05 11:36:15,253 - app.main - INFO - Schema loaded successfully
+2025-09-05 11:36:15,253 - app.main - INFO - Forecast request detected: False for message: Total sales by category in 1997
+2025-09-05 11:36:15,253 - app.main - INFO - Calling nl2sql_graph...
+2025-09-05 11:36:17,021 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-05 11:46:15,243 - app.main - INFO - === Starting chat endpoint ===
+2025-09-05 11:46:15,244 - app.main - INFO - Received message: Total sales by category in 1997
+2025-09-05 11:46:15,266 - app.main - INFO - Schema loaded successfully
+2025-09-05 11:46:15,267 - app.main - INFO - Forecast request detected: False for message: Total sales by category in 1997
+2025-09-05 11:46:15,268 - app.main - INFO - Calling nl2sql_graph...
+2025-09-05 11:46:18,337 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-05 11:47:17,897 - app.main - INFO - === Starting chat endpoint ===
+2025-09-05 11:47:17,898 - app.main - INFO - Received message: FORECAST THE SALES BY CATEGORY IN NEXT 3 MONTHS
+2025-09-05 11:47:17,910 - app.main - INFO - Schema loaded successfully
+2025-09-05 11:47:17,911 - app.main - INFO - Forecast request detected: True for message: FORECAST THE SALES BY CATEGORY IN NEXT 3 MONTHS
+2025-09-05 11:47:17,911 - app.main - INFO - Calling nl2sql_graph...
+2025-09-05 11:47:20,427 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-05 11:47:20,435 - app.main - INFO - Processing forecast request
+2025-09-13 11:50:26,528 - app.main - INFO - === Starting chat endpoint ===
+2025-09-13 11:50:26,536 - app.main - INFO - Received message: Total sales by category in 1997
+2025-09-13 11:50:26,570 - app.main - INFO - Schema loaded successfully
+2025-09-13 11:50:26,571 - app.main - INFO - Forecast request detected: False for message: Total sales by category in 1997
+2025-09-13 11:50:26,572 - app.main - INFO - Calling nl2sql_graph...
+2025-09-13 11:50:28,696 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-13 11:50:46,283 - app.main - INFO - === Starting chat endpoint ===
+2025-09-13 11:50:46,284 - app.main - INFO - Received message: Total sales by category in 1997 in pie charts
+2025-09-13 11:50:46,298 - app.main - INFO - Schema loaded successfully
+2025-09-13 11:50:46,299 - app.main - INFO - Forecast request detected: False for message: Total sales by category in 1997 in pie charts
+2025-09-13 11:50:46,299 - app.main - INFO - Calling nl2sql_graph...
+2025-09-13 11:50:48,417 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-13 11:51:24,209 - app.main - INFO - === Starting chat endpoint ===
+2025-09-13 11:51:24,211 - app.main - INFO - Received message: forecast the sales by category in next 3 months
+2025-09-13 11:51:24,229 - app.main - INFO - Schema loaded successfully
+2025-09-13 11:51:24,230 - app.main - INFO - Forecast request detected: True for message: forecast the sales by category in next 3 months
+2025-09-13 11:51:24,231 - app.main - INFO - Calling nl2sql_graph...
+2025-09-13 11:51:26,014 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-13 11:51:26,023 - app.main - INFO - Processing forecast request
